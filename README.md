@@ -185,7 +185,11 @@ This is a rewrite project converting vanilla JS to TypeScript. Contributions wel
 
 ## 🎮 Original Credits
 
-Based on the original Hextris game, modernized with TypeScript and Tailwind CSS.
+This is a TypeScript rewrite of [Hextris](https://github.com/Hextris/hextris), created by Logan Engstrom, Garrett Finucane, Noah Moroze and Michael Yang. The commit history before February 2026 is theirs.
+
+## 📄 License
+
+The original Hextris is licensed under the GNU General Public License v3.0, so this rewrite is too. See [LICENSE.md](LICENSE.md).
 
 ---
 
